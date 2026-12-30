@@ -1,31 +1,30 @@
-Summary:		Whatsapp Desktop app for Linux
+Summary:	Whatsapp Desktop app for Linux
 Name:	zapzap
-Version:		7.5.1
-Release:		1
-License:		GPLv3+
+Version:	7.5.3
+Release:	1
+License:	GPL-3.0-or-later
 Group:	Networking/Instant Messenger
 Url:		https://github.com/rafatosta/zapzap
 Source0:	https://github.com/rafatosta/zapzap/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
-# dropped (no longer applies): Patch0:	zapzap-7.2-fix-webengine-dictionaries-path.patch
-BuildRequires:		desktop-file-utils
-BuildRequires:		python-gettext
-BuildRequires:		python-pip
-BuildRequires:		python-pyproject-api
-BuildRequires:		python-pyproject-metadata
-BuildRequires:		python-qt6-webengine
-BuildRequires:		python-setuptools
-BuildRequires:		python-wheel
-BuildRequires:		pkgconfig(dbus-python)
-BuildRequires:		pkgconfig(pyside6)
-BuildRequires:		pkgconfig(python)
+Patch0:	zapzap-7.5.3-fix-webengine-dictionaries-path.patch
+BuildRequires:	desktop-file-utils
+BuildRequires:	python-gettext
+BuildRequires:	python-pip
+BuildRequires:	python-pyproject-api
+BuildRequires:	python-pyproject-metadata
+BuildRequires:	python-qt6-webengine
+BuildRequires:	python-setuptools
+BuildRequires:	python-wheel
+BuildRequires:	pkgconfig(dbus-python)
+BuildRequires:	pkgconfig(pyside6)
+BuildRequires:	pkgconfig(python)
 BuildArch:		noarch
-
-Requires:  python-qt6-gui
-Requires:  python-qt6-widgets
-Requires:  python-qt6-network
-Requires:  python-qt6-dbus
-Requires:  python-qt6-webchannel
-Requires:  python-qt6-printsupport
+Requires:		python-qt6-dbus
+Requires:		python-qt6-gui
+Requires:		python-qt6-network
+Requires:		python-qt6-printsupport
+Requires:		python-qt6-webchannel
+Requires:		python-qt6-widgets
 
 %description
 WhatsApp desktop application for Linux.

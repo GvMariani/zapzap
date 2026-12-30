@@ -1,0 +1,12 @@
+diff -rupN zapzap-7.5.3.old/zapzap/core/config/path_manager.py zapzap-7.5.3/zapzap/core/config/path_manager.py
+--- zapzap-7.5.3.old/zapzap/core/config/path_manager.py	2026-12-21 17:41:22.000000000 +0100
++++ zapzap-7.5.3/zapzap/core/config/path_manager.py	2026-12-30 11:49:47.765518933 +0100
+@@ -29,7 +29,7 @@ class PathManager:
+         },
+         Packaging.RPM: {
+             "path": "",
+-            "default": "/usr/share/qt6/qtwebengine_dictionaries",
++            "default": "/usr/lib64/qt6/qtwebengine_dictionaries",
+         },
+         Packaging.UNOFFICIAL: {
+             "path": "",
